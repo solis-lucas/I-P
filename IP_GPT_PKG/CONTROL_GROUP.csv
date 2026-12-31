@@ -1,0 +1,4 @@
+run,timeframe,occupied_bars,control_bars,control_up_success_rate,control_down_success_rate,control_up_mfe_atr,control_up_mae_atr,control_down_mfe_atr,control_down_mae_atr,zone_demand_n,zone_demand_success_rate,zone_demand_mfe_atr,zone_supply_n,zone_supply_success_rate,zone_supply_mfe_atr,edge_demand,edge_supply
+RUNS\D_XAUUSD_PERIOD_H1_ALL_H1ALL_zones.csv,PERIOD_H1,4355,59,0.813559,0.762712,4.892314,3.161470,3.161470,4.892314,708,0.651130,5.188988,609,0.600985,4.307789,-0.162429,-0.161727
+RUNS\D_XAUUSD_PERIOD_H4_ALL_H4ALL_zones.csv,PERIOD_H4,1305,11,0.818182,0.818182,4.851737,3.523840,3.523840,4.851737,265,0.645283,5.472451,188,0.579787,3.503881,-0.172899,-0.238395
+RUNS\D_XAUUSD_PERIOD_M15_ALL_M15ALL_zones.csv,PERIOD_M15,18217,195,0.841026,0.764103,4.319119,4.216918,4.216918,4.319119,2691,0.671126,6.091845,2417,0.642532,5.196620,-0.169900,-0.121570

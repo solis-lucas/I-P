@@ -1,0 +1,2 @@
+run,schema_version,ea_version,timeframe,zones_rows,events_rows,bars_rows,zones_detected_meta,events_written_meta,bars_written_meta,loaded_bars_meta,errors_total,warnings_total
+RUNS\D_XAUUSD_PERIOD_M5_ALL_2024ALL_zones.csv,2.00,1.02,PERIOD_M5,127159,0,0,18630,40154,68375,69423,0,0

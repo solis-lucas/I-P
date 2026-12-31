@@ -1,0 +1,2 @@
+run,timeframe,occupied_bars,control_bars,control_up_success_rate,control_down_success_rate,control_up_mfe_atr,control_up_mae_atr,control_down_mfe_atr,control_down_mae_atr,zone_demand_n,zone_demand_success_rate,zone_demand_mfe_atr,zone_supply_n,zone_supply_success_rate,zone_supply_mfe_atr,edge_demand,edge_supply
+RUNS\D_XAUUSD_PERIOD_M5_ALL_2026ALL_zones.csv,PERIOD_M5,61690,396,0.777778,0.810606,3.557428,3.903057,3.903057,3.557428,9225,0.664390,4.794185,9531,0.686497,5.316542,-0.113388,-0.124109

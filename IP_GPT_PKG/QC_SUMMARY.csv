@@ -1,0 +1,4 @@
+run,schema_version,ea_version,timeframe,zones_rows,events_rows,bars_rows,zones_detected_meta,events_written_meta,bars_written_meta,loaded_bars_meta,errors_total,warnings_total
+RUNS\D_XAUUSD_PERIOD_H1_ALL_H1ALL_zones.csv,2.00,1.02,PERIOD_H1,9855,0,0,1441,2669,5745,7030,0,0
+RUNS\D_XAUUSD_PERIOD_H4_ALL_H4ALL_zones.csv,2.00,1.02,PERIOD_H4,2973,0,0,528,891,1554,2966,0,0
+RUNS\D_XAUUSD_PERIOD_M15_ALL_M15ALL_zones.csv,2.00,1.02,PERIOD_M15,39290,0,0,5536,10794,22960,24180,0,0
